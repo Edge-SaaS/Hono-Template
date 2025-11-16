@@ -1,0 +1,89 @@
+{
+  "users": [
+    {
+      "id": "1",
+      "email": "alice@example.com",
+      "name": "Alice Dubois",
+      "role": "admin",
+      "createdAt": "2024-01-15T10:00:00Z"
+    },
+    {
+      "id": "2",
+      "email": "bob@example.com",
+      "name": "Bob Martin",
+      "role": "user",
+      "createdAt": "2024-02-20T14:30:00Z"
+    },
+    {
+      "id": "3",
+      "email": "charlie@example.com",
+      "name": "Charlie Leroy",
+      "role": "user",
+      "createdAt": "2024-03-10T09:15:00Z"
+    }
+  ],
+  "products": [
+    {
+      "id": "1",
+      "name": "planA",
+      "price": 9.99
+    },
+    {
+      "id": "2",
+      "name": "planB",
+      "price": 29.99
+    },
+    {
+      "id": "3",
+      "name": "planC",
+      "price": 99.99
+    }
+  ],
+  "orders": [
+    {
+      "id": "1",
+      "userId": "2",
+      "productId": "1",
+      "status": "completed",
+      "amount": 9.99,
+      "createdAt": "2024-02-21T10:00:00Z"
+    },
+    {
+      "id": "2",
+      "userId": "3",
+      "productId": "2",
+      "status": "pending",
+      "amount": 29.99,
+      "createdAt": "2024-03-11T15:30:00Z"
+    }
+  ],
+  "tasks": [
+    {
+      "id": "1",
+      "userId": "2",
+      "title": "Configurer le backend",
+      "description": "Mettre en place Hono avec Cloudflare Workers",
+      "status": "done",
+      "priority": "high",
+      "dueDate": "2024-03-01T00:00:00Z"
+    },
+    {
+      "id": "2",
+      "userId": "2",
+      "title": "Créer les routes API",
+      "description": "Implémenter CRUD pour users et products",
+      "status": "in-progress",
+      "priority": "high",
+      "dueDate": "2024-03-15T00:00:00Z"
+    },
+    {
+      "id": "3",
+      "userId": "3",
+      "title": "Tester l'authentification",
+      "description": "Vérifier JWT et middleware",
+      "status": "todo",
+      "priority": "medium",
+      "dueDate": "2024-03-20T00:00:00Z"
+    }
+  ]
+}
